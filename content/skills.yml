@@ -1,31 +1,68 @@
-# content/skills.yml — the complete skill vocabulary. Owner: A.
-#
-# This list is closed: every skill id used in content/projects/*.yml must appear here.
-# id:       lowercase, hyphenated, no spaces. Never change an id once a project uses it.
-# label:    what a human reads.
-# category: language | method | tool | domain | soft
-#
-# Write the ids yourself from the CV. Then ask your agent to look for variants it has
-# merged (e.g. "Python", "python", "Python (advanced)") and check you agree.
-
 - id: python
   label: Python
+  what: A programming language widely used for data analysis and modelling.
   category: language
-
 - id: r
   label: R
+  what: A statistical programming language for data analysis and graphics.
   category: language
-
-- id: statistics
-  label: Statistics
+- id: data-science
+  label: Data science
+  what: Using programming and statistics to extract insights from data.
   category: method
-
+- id: large-scale-data
+  label: Large-scale database analysis
+  what: Analysis of very large health datasets to study population questions.
+  category: method
+- id: geospatial-epidemiology
+  label: Geospatial epidemiology
+  what: Study of how location and environment relate to health outcomes.
+  category: method
 - id: gis
   label: GIS
+  what: Software for mapping and analysing geographic information.
   category: tool
-
-- id: science-communication
-  label: Science communication
-  category: soft
-
-# TODO: replace all of the above with your own list.
+- id: mixed-methods
+  label: Mixed methods
+  what: Combining quantitative and qualitative data in one study.
+  category: method
+- id: participatory-research
+  label: Participatory research
+  what: Research designed and guided with patients, communities or stakeholders.
+  category: method
+- id: intersectional-analysis
+  label: Intersectional analysis
+  what: Examining how sex, gender, socioeconomic status and other factors combine.
+  category: method
+- id: sex-gender-analysis
+  label: Sex and gender analysis
+  what: Analysing health data by sex and gender to identify differences.
+  category: method
+- id: knowledge-translation
+  label: Knowledge translation
+  what: Turning research evidence into practical guidance, policy or clinical tools.
+  category: method
+- id: systematic-review
+  label: Systematic review
+  what: Identifying and summarising all published studies on one question.
+  category: method
+- id: meta-analysis
+  label: Meta-analysis
+  what: Pools the published studies on one question into a single estimate.
+  category: method
+- id: epidemiology
+  label: Epidemiology
+  what: The study of health and disease patterns in populations.
+  category: domain
+- id: digital-health
+  label: Digital health
+  what: Use of digital tools and systems to support health care.
+  category: domain
+- id: ai-decision-support
+  label: AI decision support
+  what: Computer systems that help clinicians or patients make care decisions.
+  category: tool
+- id: delphi
+  label: Delphi method
+  what: A structured consensus method using repeated expert or stakeholder surveys.
+  category: method

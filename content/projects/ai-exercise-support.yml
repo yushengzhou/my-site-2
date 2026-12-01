@@ -1,0 +1,16 @@
+id: ai-exercise-support
+title: AI decision support for personalized resistance exercise in CAD
+short: AI exercise support
+summary: Developing a computerized AI decision support system to automate personalized Resistance
+  Exercise Training prescriptions for patients with CAD.
+start: null
+end: null
+skills:
+- digital-health
+- ai-decision-support
+evidence:
+  digital-health: Developing a computerized AI decision support system for patients with CAD.
+  ai-decision-support: Automating prescription of personalized Resistance Exercise Training
+    programs for patients with CAD.
+artifacts: []
+page: null

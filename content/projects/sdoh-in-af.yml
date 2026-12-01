@@ -1,0 +1,20 @@
+id: sdoh-in-af
+title: Social determinants and atrial fibrillation outcomes
+short: SDOH in AF
+summary: Studies of how social determinants of health and sex/gender relate to adverse cardiovascular
+  outcomes in atrial fibrillation.
+start: null
+end: null
+skills:
+- large-scale-data
+- data-science
+- sex-gender-analysis
+evidence:
+  large-scale-data: Using UK Biobank data to study social determinants of health and adverse
+    outcomes in atrial fibrillation.
+  data-science: Analyzing UK Biobank data on social determinants and adverse cardiovascular
+    outcomes.
+  sex-gender-analysis: Conducting sex-stratified analyses of gendered social determinants
+    and adverse cardiovascular outcomes.
+artifacts: []
+page: null

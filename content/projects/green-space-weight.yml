@@ -1,0 +1,18 @@
+id: green-space-weight
+title: Green space and childhood weight status
+short: Green space & weight
+summary: Studies comparing green space exposure measures and built-environment factors associated
+  with children's weight status in Hannover.
+start: null
+end: null
+skills:
+- geospatial-epidemiology
+- gis
+- epidemiology
+evidence:
+  geospatial-epidemiology: Examining associations between surrounding green space and children's
+    weight status using population-based data.
+  gis: Comparing different greenspace exposure measurements in an explorative study.
+  epidemiology: Using population-based school entry examination data in the Hannover Region.
+artifacts: []
+page: null

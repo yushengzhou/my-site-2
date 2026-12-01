@@ -1,13 +1,13 @@
 ---
-title: "TODO your name"
-subtitle: "TODO your affiliation"
+title: "Yusheng Zhou"
+subtitle: "KITE | Toronto Rehab | University Health Network (UHN)"
 title-block-style: none
 format:
   html:
     page-layout: full
 ---
 
-**TODO** one paragraph about who you are and what you work on.
+Environmental epidemiologist and planetary health researcher focused on clinical impacts of natural environments and nature-based solutions. Works with large-scale administrative data such as UK Biobank and CLSA to study extreme heat, green space and cardiovascular health. Co-leads initiatives to integrate environmental health counseling into cardiac rehabilitation.
 
 ## Selected projects
 

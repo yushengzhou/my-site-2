@@ -23,17 +23,17 @@ project:
     - assets/graph/graph.json
 
 website:
-  title: "TODO your name"
+  title: "Yusheng Zhou"
   # One line about the person, used by search engines and when the link is shared.
-  description: "TODO one line about what you work on"
+  description: "Environmental epidemiologist and planetary health researcher focused on clinical impacts of natural environments and nature-based solutions."
   search: false
   # A docked profile card on the left and the sections beside it: the layout of a printed
   # academic CV, kept on screen while you read. No photograph: a CV uploads no picture, and
   # a stranger's face on somebody else's site is worse than no face at all.
   sidebar:
     - id: profile
-      title: "TODO your name"
-      subtitle: "TODO your affiliation"
+      title: "Yusheng Zhou"
+      subtitle: "KITE | Toronto Rehab | University Health Network (UHN)"
       style: docked
       collapse-level: 1
       contents:
@@ -45,9 +45,18 @@ website:
           contents: projects
         - href: skills.qmd
           text: Skills
-      tools: []  # filled from content/person.yml links
+      tools:
+        - icon: person-badge
+          href: "https://orcid.org/0009-0003-6736-6496"
+          text: "ORCID"
+          aria-label: "ORCID profile"
+        - icon: linkedin
+          href: "https://www.linkedin.com/in/yusheng-zhou-4a4a16aa/"
+          text: "LinkedIn"
+          aria-label: "LinkedIn profile"
+
   page-footer:
-    left: "TODO your name"
+    left: "Yusheng Zhou"
     center: "Built from a CV: every page is generated from one data file, not typed in HTML."
     right: ""
 format:
